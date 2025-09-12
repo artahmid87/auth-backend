@@ -1,0 +1,13 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "project management application",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+
+  "scripts": {
+    "dev": "node index.js"
+  }
+}
